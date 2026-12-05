@@ -31,3 +31,4 @@ Based in Malabe, Sri Lanka, my work spans construction economics, applied machin
 - **LinkedIn:** [Pramuditha Coomasaru](https://www.linkedin.com/in/pramuditha-coomasaru-7529643a/)
 - **ORCID:** [0000-0001-6086-3666](https://orcid.org/0000-0001-6086-3666)
 - **Google Scholar:** [Pramuditha Coomasaru](https://scholar.google.com/citations?hl=en&user=A0cPOKMAAAAJ)
+- **TradingView:** [pcooma](https://www.tradingview.com/u/pcooma/) — 12 Pine Script strategies/indicators, 215 followers, 2,371 boosts
