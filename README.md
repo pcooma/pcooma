@@ -29,6 +29,22 @@ Based in Malabe, Sri Lanka, my work spans construction economics, applied machin
 
 - **Workshops & Outreach:** Resource Person for SLIIT 3-day AI & ML Workshop (Jan 2026), YCF AI Master Class Series (Nov 2025 – Mar 2026), School AI/Tech Outreach (Matara & Bandaragama), and Future Begins 2026 Career Development Workshop (Kalutara).
 - **Conference Platforms:** Volunteer Developer for SICET 2026, SICET 2027, and NEW2AN 2026 registration platforms.
+
+---
+
+## Research & Honors
+
+- **Publications:** 15 peer-reviewed & conference publications.
+- **Honors:** Best Scientific Paper, 16th ICSBE 2025.
+- **PhD Research:** ML-driven cost prediction at SLIIT.
+
+---
+
+## Professional Memberships
+
+- **IQSSL:** Technical Member
+- **SLAAS:** Life Member
+
 ---
 
 ## Connect
