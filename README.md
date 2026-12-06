@@ -37,6 +37,8 @@ Based in Malabe, Sri Lanka, my work spans construction economics, applied machin
 - **Publications:** 15 peer-reviewed & conference publications.
 - **Honors:** Best Scientific Paper, 16th ICSBE 2025.
 - **PhD Research:** ML-driven cost prediction at SLIIT.
+- **TradingView Community Recognition:** 2,371 boosts across 12 open-source Pine Script strategies & indicators (215 followers, `@pcooma`).
+- **GitHub Achievements:** Pull Shark (x2), YOLO, and Pair Extraordinaire.
 
 ---
 
@@ -46,11 +48,3 @@ Based in Malabe, Sri Lanka, my work spans construction economics, applied machin
 - **SLAAS:** Life Member
 
 ---
-
-## Connect
-
-- **Website:** [pcooma.com](https://pcooma.com/)
-- **LinkedIn:** [Pramuditha Coomasaru](https://www.linkedin.com/in/pramuditha-coomasaru-7529643a/)
-- **ORCID:** [0000-0001-6086-3666](https://orcid.org/0000-0001-6086-3666)
-- **Google Scholar:** [Pramuditha Coomasaru](https://scholar.google.com/citations?hl=en&user=A0cPOKMAAAAJ)
-- **TradingView:** [pcooma](https://www.tradingview.com/u/pcooma/) — 12 Pine Script strategies/indicators, 215 followers, 2,371 boosts
